@@ -1,0 +1,13 @@
+Chest X-Ray Model — Test Set Classification Report
+=======================================================
+
+                   precision    recall  f1-score   support
+
+        Emphysema       0.33      0.74      0.45       169
+           Normal       0.51      0.68      0.59       631
+            Other       0.70      0.33      0.45       590
+Silicosis_Pattern       0.55      0.45      0.50       582
+
+         accuracy                           0.51      1972
+        macro avg       0.52      0.55      0.50      1972
+     weighted avg       0.56      0.51      0.51      1972

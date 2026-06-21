@@ -151,7 +151,55 @@ xray_project/
 
 ---
 
-## ▶️ How to Run
+## 🆕 Fresh Setup (after cloning/downloading this repo)
+
+If you're setting this up on a **new machine** (or re-downloading from
+GitHub), follow these steps in order:
+
+```bash
+# 1. Go into the project folder
+cd xray_project
+
+# 2. Create and activate a virtual environment
+python -m venv venv
+venv\Scripts\activate          # Windows
+# source venv/bin/activate     # macOS/Linux
+
+# 3. Install PyTorch FIRST (separately — see requirements.txt for why)
+# For NVIDIA GPU (check your CUDA version with `nvidia-smi` first):
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+# For CPU-only (no GPU):
+pip install torch torchvision torchaudio
+
+# 4. Install all other dependencies
+pip install -r requirements.txt
+
+# 5. Verify GPU is detected (optional, skip if CPU-only)
+python -c "import torch; print('CUDA available:', torch.cuda.is_available())"
+```
+
+### ⚠️ Files NOT included in this repo (must be provided separately)
+These were excluded via `.gitignore` because they're too large for GitHub:
+
+| Missing item | What to do |
+|---|---|
+| `Data/images/` | Re-download Indiana Chest X-Ray dataset images |
+| `NIH_data/images/` | Re-download NIH ChestX-ray14 zip parts from Kaggle |
+| `xray_model.pth` | Either retrain using `train_model.py`, or get the file separately (e.g. Google Drive link) and place it in the project root |
+| `venv/` | Recreated fresh via the setup steps above — never copy this folder between machines |
+
+### ✅ Quick health check
+Once everything is in place, confirm the app launches cleanly:
+```bash
+python app.py
+```
+If `xray_model.pth` and `label_map.json` are present and all images/folders
+match the structure in **Project Structure** above, the app should load the
+model and be ready to scan within a few seconds.
+
+---
+
+
 
 ```bash
 # 1. Activate the virtual environment

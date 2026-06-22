@@ -42,27 +42,27 @@ running **100% locally**, with no internet connection or API key required.
 
 ```
 ┌──────────────────────────────┬──────────────────────────────────┐
-│   IMAGING VIEWPORT            │   SCAN REPORT TERMINAL            │
-│                               │                                    │
-│   [ X-ray / Heatmap preview ] │   >> AI Prediction                │
-│                               │   >> Probability distribution     │
-│   ── PATIENT INFO ──          │   >> Findings summary             │
-│    Name / Age / Gender /      │   >> Recommendation               │
-│    Doctor                     │   >> Similar reference cases      │
-│                               │   >> Disclaimer                   │
-│   ── SCAN CONTROLS ──         │                                    │
-│    Load X-Ray                │                                    │
-│    Run Scan Analysis         │                                    │
-│    Toggle Heatmap            │                                    │
-│    Reset Console             │                                    │
-│                               │                                    │
-│   ── EXPORT ──                │                                    │
-│    Export Report (.txt)      │                                    │
-│    Export PDF Report         │                                    │
-│                               │                                    │
-│   ── MODEL INSIGHTS ──        │                                    │
-│    View Training Graph       │                                    │
-│    Model Evaluation          │                                    │
+│   IMAGING VIEWPORT           │   SCAN REPORT TERMINAL           │
+│   [ X-ray / Heatmap preview ]│   >> AI Prediction               │
+│                              │                                  │
+│                              │   >> Probability distribution    │
+│   ── PATIENT INFO ──         │   >> Findings summary            │
+│    Name / Age / Gender /     │   >> Recommendation              │
+│    Doctor                    │   >> Similar reference cases     │
+│                              │   >> Disclaimer                  │
+│   ── SCAN CONTROLS ──        │                                  │
+│    Load X-Ray                │                                  │
+│    Run Scan Analysis         │                                  │
+│    Toggle Heatmap            │                                  │
+│    Reset Console             │                                  │
+│                              │                                  │
+│   ── EXPORT ──               │                                  │
+│    Export Report (.txt)      │                                  │
+│    Export PDF Report         │                                  │
+│                              │                                  │
+│   ── MODEL INSIGHTS ──       │                                  │
+│    View Training Graph       │                                  │
+│    Model Evaluation          │                                  │
 └──────────────────────────────┴──────────────────────────────────┘
 ```
 
